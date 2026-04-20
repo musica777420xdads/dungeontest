@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local lp = Players.LocalPlayer
 
-local MAIN_USERNAME = "pricebinhharold23"
+local MAIN_USERNAME = "test"
 local ENABLE_FRUIT_AURA = true
 
 local IS_MAIN = (lp.Name == MAIN_USERNAME)
